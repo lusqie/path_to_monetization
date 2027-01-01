@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>С нуля до монетизации: путь с нуля</title>
+<meta name="description" content="365 дней пути с нуля до монетизации: дневник в TikTok и Telegram.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;500;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#08080a;--panel:#101014;--line:#26262d;--text:#f5f5f2;--mute:#9a9aa0;--ice:#c9d3e6;--gold:#d8c9a8;--navy:#1b2c66;--red:#b3203a}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--text);font:300 17px/1.65 Inter,system-ui,sans-serif;overflow-x:hidden}
+.wrap{width:min(1040px,100% - 40px);margin:auto}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--ice);outline-offset:4px}
+nav{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:12px;padding:24px 0}
+nav b{font-weight:700}
+nav div{display:flex;gap:24px}
+nav a{text-decoration:none;color:var(--mute);transition:color .2s}
+nav a:hover{color:var(--text)}
+h1,h2{font-weight:700;line-height:1.1;letter-spacing:-.03em;text-wrap:balance}
+h1{font-size:clamp(2.6rem,7vw,5rem)}
+h2{font-size:clamp(1.9rem,4.5vw,3.2rem)}
+p{color:var(--mute);max-width:60ch}
+section{padding:96px 0;scroll-margin-top:16px}
+.ring{border-radius:50%;background:conic-gradient(#39404f,#eef3ff,#596275,#0f131b,#e8d3a2,#4a5264,#dbe6ff,#39404f);-webkit-mask:radial-gradient(farthest-side,#0000 70%,#000 71%);mask:radial-gradient(farthest-side,#0000 70%,#000 71%);animation:spin 14s linear infinite}
+@keyframes spin{to{transform:rotate(1turn)}}
+.stage{position:relative;isolation:isolate}
+.glow{position:absolute;z-index:-1;pointer-events:none;filter:drop-shadow(0 0 40px #7ea6ff55)}
+.hero{display:grid;grid-template-columns:1.4fr 1fr;gap:40px;align-items:center;min-height:72vh;padding:48px 0}
+.hero p{margin:24px 0 32px}
+.hero .ring{width:100%;max-width:340px;aspect-ratio:1;justify-self:center}
+.btns{display:flex;gap:14px;flex-wrap:wrap}
+.btn{display:inline-block;padding:15px 28px;border:1px solid var(--line);border-radius:99px;text-decoration:none;font-weight:500;transition:transform .2s,border-color .2s,background .2s}
+.btn:hover{transform:translateY(-2px);border-color:var(--ice)}
+.btn.main{background:var(--text);color:var(--bg);border-color:var(--text)}
+.btn.main:hover{background:var(--ice)}
+.channel{margin-top:12px;color:var(--gold)}
+.track{display:grid;grid-template-columns:repeat(5,1fr);margin-top:56px;position:relative}
+.bar{position:absolute;left:10%;right:10%;top:13px;height:2px;background:var(--line)}
+.fill{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--ice),var(--gold));box-shadow:0 0 14px #b9d4ff99;transition:width .6s ease}
+.step{position:relative;background:none;border:0;color:var(--mute);font:inherit;font-size:.9rem;line-height:1.4;cursor:pointer;display:flex;flex-direction:column;align-items:center;gap:16px;padding:0 6px;text-align:center}
+.step i{width:28px;height:28px;border-radius:50%;background:var(--bg);border:2px solid var(--line);transition:.4s}
+.step.on i{border-color:var(--ice);box-shadow:inset 0 0 0 6px var(--bg),inset 0 0 0 14px var(--ice)}
+.step.on,.step:hover{color:var(--text)}
+.detail{margin-top:36px;padding:24px 28px;background:var(--panel);border-left:2px solid var(--gold);min-height:112px}
+.detail strong{font-weight:500}
+ul{list-style:none;margin-top:48px}
+li{padding:20px 0;border-top:1px solid var(--line)}
+.final{text-align:center;padding:130px 0;overflow:hidden}
+.final .glow{width:520px;height:520px;left:calc(50% - 260px);top:calc(50% - 260px);opacity:.22}
+.final p{margin:22px auto 34px}
+.final .btns{justify-content:center}
+footer{border-top:1px solid var(--line);padding:28px 0;color:var(--mute);font-size:.9rem}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px}
+@media(max-width:700px){
+.hero{grid-template-columns:1fr}
+.hero .ring{max-width:220px;grid-row:1}
+section{padding:72px 0}
+.track{grid-template-columns:1fr;gap:28px}
+.bar{display:none}
+.step{flex-direction:row;text-align:left}
+.step i{flex:none}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+nav{border-bottom:1px solid var(--line)}
+.hero{min-height:88vh;grid-template-columns:1.25fr 1fr}
+h1{font-size:clamp(2.3rem,5.4vw,4.1rem)}
+.badge{display:inline-block;font-size:.75rem;letter-spacing:.16em;color:var(--gold);border:1px solid var(--line);border-radius:99px;padding:7px 16px;margin-bottom:24px}
+.badge:before{content:"";display:inline-block;width:22px;height:8px;margin-right:10px;background:linear-gradient(90deg,var(--navy) 35%,var(--red) 35% 57%,#eee 57% 78%,var(--red) 78%)}
+#coin{position:relative;height:min(560px,70vh);background:radial-gradient(closest-side,#1b2c6666,#0000);display:grid;place-items:center;font:700 14rem/1 sans-serif;color:var(--ice)}
+#coin canvas{position:absolute;inset:0;width:100%;height:100%}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:40px}
+.card{background:linear-gradient(160deg,#ffffff0d,#ffffff03);backdrop-filter:blur(12px);border:1px solid var(--line);border-top-color:#ffffff38;border-radius:18px;padding:26px;transform:perspective(800px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transition:transform .15s,border-color .2s}
+.card:hover{border-color:var(--ice)}
+.card h3{font-size:1.15rem;line-height:1.35;margin-bottom:10px;font-weight:500}
+.num{color:var(--gold);margin-bottom:28px}
+.cards a{text-decoration:none}
+.tags{display:flex;flex-wrap:wrap;gap:10px;margin-top:20px}
+.tags li{border:1px solid var(--line);border-radius:99px;padding:6px 16px;font-size:.85rem}
+.stealth{margin-top:18px}
+.stats{margin-top:20px;color:var(--gold)}
+.reveal{opacity:0;translate:0 28px;transition:opacity .7s,translate .7s}
+.reveal.in{opacity:1;translate:0}
+@media(max-width:700px){.hero,.cards{grid-template-columns:1fr}#coin{height:340px;font-size:9rem;order:-1}}
+</style>
+</head>
+<body>
+<nav class="wrap">
+  <b lang="ru">С нуля до монетизации</b>
+  <div><a href="#about">О проекте</a><a href="#log">Дневник TikTok</a><a href="#road">Путь</a><a href="#follow">Подписаться</a></div>
+</nav>
+
+<main>
+<header class="wrap hero">
+  <div>
+    <span class="badge">ОТ НУЛЯ ДО МОНЕТИЗАЦИИ</span>
+    <h1>Строю американский YouTube. Фиксирую каждый шаг.</h1>
+    <p>Создаю захватывающие истории о 30-дневных челленджах, веду ежедневный дневник в TikTok и показываю изнанку пути к монетизации в Telegram.</p>
+    <div class="btns">
+      <a class="btn main" href="https://t.me/MonetaYT365" target="_blank" rel="noopener noreferrer">Перейти в Telegram</a>
+      <a class="btn" href="https://www.tiktok.com/@moneta.yt0" target="_blank" rel="noopener noreferrer">Подписаться в TikTok</a>
+    </div>
+  </div>
+  <div id="coin" role="img" aria-label="Вращающийся знак доллара в цветах американского флага">$</div>
+</header>
+
+<section class="wrap reveal" id="about">
+  <h2>Анимационные истории, от которых не оторваться</h2>
+  <p style="margin-top:18px">Динамичные сюжеты об экстремальных 30-дневных челленджах: выразительные мультперсонажи, напряжённые повороты и обложки, разжигающие любопытство. Всё — для американской аудитории YouTube.</p>
+  <div class="cards"><article class="card tilt"><div class="num">1</div><h3>Идея и хук</h3><p>Превращаю экстремальные привычки и рискованные пари в завязки, которые цепляют зрителя из США.</p></article><article class="card tilt"><div class="num">2</div><h3>Производство и анимация</h3><p>Сценарий, ритм, живые 2D-персонажи и монтаж с нарастающим напряжением, чтобы удержать зрителя дольше первых 30 секунд.</p></article><article class="card tilt"><div class="num">3</div><h3>Аналитика и доработка</h3><p>Публикую для англоязычной аудитории, тестирую названия и обложки, разбираю время просмотра и улучшаю каждое видео на пути к монетизации.</p></article></div>
+</section>
+
+<section class="wrap reveal" id="log">
+  <h2>Дневник TikTok</h2>
+  <div class="stats"><a href="https://www.tiktok.com/@moneta.yt0" target="_blank" rel="noopener noreferrer">@moneta.yt0</a></div>
+  <ul class="tags"><li>Цель — 365 дней</li><li>Только Long-видео</li><li>100% дисциплина</li><li>День 3</li></ul>
+  <div class="cards"><a class="card tilt" href="https://www.tiktok.com/@moneta.yt0" target="_blank" rel="noopener noreferrer"><div class="num">День 1 / 365</div><h3>Начало пути</h3><p>129 просмотров</p></a><a class="card tilt" href="https://www.tiktok.com/@moneta.yt0" target="_blank" rel="noopener noreferrer"><div class="num">День 2 / 365</div><h3>Набираю темп</h3><p>175 просмотров</p></a><a class="card tilt" href="https://www.tiktok.com/@moneta.yt0" target="_blank" rel="noopener noreferrer"><div class="num">День 3 / 365</div><h3>Стабильность важнее хайпа</h3><p>149 просмотров</p></a></div>
+  <div class="card stealth"><h3>Почему YouTube-канал скрыт</h3><p>Американский канал намеренно не раскрывается. Такая стелс-стратегия сохраняет чистый таргетинг алгоритмов на США и не даёт трафику из других стран размывать аудиторию.</p></div>
+</section>
+
+<section class="wrap reveal" id="road">
+  <h2>Путь к монетизации</h2>
+  <div class="channel"><span lang="ru">С нуля до монетизации</span> <a href="https://t.me/MonetaYT365" target="_blank" rel="noopener noreferrer">@MonetaYT365</a></div>
+  <p style="margin-top:16px">Закрытая кухня в Telegram: как с абсолютного нуля расти в американской нише YouTube.</p>
+
+  <div class="track">
+    <div class="bar" aria-hidden="true"><span class="fill"></span></div>
+    <button class="step" data-d="Первые публикации на конкурентном рынке США — без готовой аудитории."><i></i>Запуск</button>
+    <button class="step" data-d="Тестирую вступления, пока одно из них не заставит зрителя перестать листать."><i></i>Первый вирусный хук</button>
+    <button class="step" data-d="Изучаю, где зрители уходят, и монтирую так, чтобы они оставались."><i></i>Мастерство удержания</button>
+    <button class="step" data-d="Набираю часы просмотра и первую тысячу подписчиков."><i></i>Часы и 1000 подписчиков</button>
+    <button class="step" data-d="Цель: канал проходит требования и начинает зарабатывать."><i></i>Монетизация открыта</button>
+  </div>
+  <div class="detail" aria-live="polite"><strong id="name"></strong><p id="desc"></p></div>
+
+  <ul>
+    <li>Развитие англоязычных YouTube-каналов на конкурентном рынке США.</li>
+    <li>Честные разборы экспериментов, провалов, цифр и прорывов.</li>
+    <li>Пошаговый путь к монетизации YouTube — открыто, вместе с сообществом.</li>
+  </ul>
+</section>
+
+<section class="final stage" id="follow">
+  <div class="ring glow" aria-hidden="true"></div>
+  <div class="wrap">
+    <h2>Следите за путём с первого дня.</h2>
+    <p>365-дневный челлендж — в TikTok, честная изнанка процесса — в Telegram.</p>
+    <div class="btns">
+      <a class="btn main" href="https://t.me/MonetaYT365" target="_blank" rel="noopener noreferrer">Перейти в Telegram</a>
+      <a class="btn" href="https://www.tiktok.com/@moneta.yt0" target="_blank" rel="noopener noreferrer">Подписаться в TikTok</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span><span lang="ru">С нуля до монетизации</span> • <a href="https://t.me/MonetaYT365" target="_blank" rel="noopener noreferrer">t.me/MonetaYT365</a> • <a href="https://www.tiktok.com/@moneta.yt0" target="_blank" rel="noopener noreferrer">tiktok.com/@moneta.yt0</a></span>
+  </div>
+</footer>
+
+<script>
+const steps=[...document.querySelectorAll('.step')];
+function pick(n){
+  steps.forEach((s,i)=>{s.classList.toggle('on',i<=n);s.setAttribute('aria-pressed',i===n)});
+  document.querySelector('.fill').style.width=n/(steps.length-1)*100+'%';
+  document.getElementById('name').textContent=steps[n].textContent;
+  document.getElementById('desc').textContent=steps[n].dataset.d;
+}
+steps.forEach((s,i)=>s.addEventListener('click',()=>pick(i)));
+pick(0);
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script>
+const still=matchMedia('(prefers-reduced-motion:reduce)').matches;
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.08});
+document.querySelectorAll('.reveal').forEach(e=>io.observe(e));
+if(!still)document.querySelectorAll('.tilt').forEach(c=>{
+  c.onpointermove=e=>{const r=c.getBoundingClientRect();c.style.setProperty('--ry',((e.clientX-r.left)/r.width-.5)*10+'deg');c.style.setProperty('--rx',(.5-(e.clientY-r.top)/r.height)*10+'deg')};
+  c.onpointerleave=()=>{c.style.setProperty('--rx','0deg');c.style.setProperty('--ry','0deg')};
+});
+(function(){
+const box=document.getElementById('coin');let R;
+try{R=new THREE.WebGLRenderer({antialias:true,alpha:true})}catch(e){return}
+R.setPixelRatio(Math.min(devicePixelRatio,2));R.outputEncoding=THREE.sRGBEncoding;
+box.textContent='';box.appendChild(R.domElement);
+const scene=new THREE.Scene(),cam=new THREE.PerspectiveCamera(35,1,.1,100);cam.position.z=10.4;
+const canvas=(w,h)=>{const c=document.createElement('canvas');c.width=w;c.height=h;return[c,c.getContext('2d')]};
+// studio reflections
+const[ec,e]=canvas(1024,512);e.fillStyle='#15161c';e.fillRect(0,0,1024,512);
+[[80,90,'#fff'],[380,40,'#7d93d8'],[600,120,'#fff'],[880,50,'#d8606f']].forEach(([x,w,col])=>{e.fillStyle=col;e.fillRect(x,60,w,300)});
+const et=new THREE.CanvasTexture(ec);et.mapping=THREE.EquirectangularReflectionMapping;et.encoding=THREE.sRGBEncoding;
+scene.environment=new THREE.PMREMGenerator(R).fromEquirectangular(et).texture;
+// flag paint
+const[fc,f]=canvas(640,1120);
+for(let i=0;i<13;i++){f.fillStyle=i%2?'#f1ede4':'#b3132f';f.fillRect(0,i*1120/13,640,1120/13+1)}
+const ch=7*1120/13;f.fillStyle='#0d2167';f.fillRect(0,0,360,ch);f.fillStyle='#fff';
+for(let r=0;r<9;r++)for(let c=r%2;c<11;c+=2){f.beginPath();for(let k=0;k<10;k++){const a=k*Math.PI/5-Math.PI/2,d=k%2?7:17;f.lineTo(25+c*31+d*Math.cos(a),45+r*64+d*Math.sin(a))}f.fill()}
+const flag=new THREE.CanvasTexture(fc);flag.encoding=THREE.sRGBEncoding;flag.anisotropy=8;
+const paint=new THREE.MeshPhysicalMaterial({map:flag,metalness:.35,roughness:.28,clearcoat:1,clearcoatRoughness:.1});
+const chrome=new THREE.MeshStandardMaterial({color:0xdfe4ee,metalness:1,roughness:.16});
+// the $ letterform: a thick S outline plus two bar ends
+const path=[],arc=(cy,a0,a1)=>{for(let i=0;i<=60;i++){const a=(a0+(a1-a0)*i/60)*Math.PI/180;path.push(new THREE.Vector2(1.15*Math.cos(a),cy+.9*Math.sin(a)))}};
+arc(.9,22,270);path.pop();arc(-.9,90,-158);
+const L=[],Rt=[];path.forEach((p,i)=>{const t=path[Math.min(i+1,path.length-1)].clone().sub(path[Math.max(i-1,0)]).normalize(),n=new THREE.Vector2(-t.y,t.x).multiplyScalar(.34);L.push(p.clone().add(n));Rt.push(p.clone().sub(n))});
+const letter=new THREE.Group();
+function solid(pts,depth){
+  const g=new THREE.ExtrudeGeometry(new THREE.Shape(pts),{depth,bevelThickness:.1,bevelSize:.07,bevelSegments:4});
+  g.translate(0,0,-depth/2);
+  const P=g.attributes.position,U=g.attributes.uv;
+  for(let i=0;i<P.count;i++){const u=(P.getX(i)+1.6)/3.2;U.setXY(i,P.getZ(i)<0?1-u:u,(P.getY(i)+2.8)/5.6)}
+  letter.add(new THREE.Mesh(g,[paint,chrome]));
+}
+solid(L.concat(Rt.reverse()),.6);
+[[1.9,2.65],[-2.65,-1.9]].forEach(([a,b])=>solid([[-.26,a],[.26,a],[.26,b],[-.26,b]].map(v=>new THREE.Vector2(...v)),.56));
+const rig=new THREE.Group();rig.add(letter);scene.add(rig);
+scene.add(new THREE.AmbientLight(0xffffff,.25));
+[[0xffffff,.9,3,4,6],[0x4d6bff,1.4,-6,2,-3],[0xff4a5e,1.1,6,-2,-3]].forEach(([c,i,x,y,z])=>{const l=new THREE.DirectionalLight(c,i);l.position.set(x,y,z);scene.add(l)});
+const size=()=>{const w=box.clientWidth,h=box.clientHeight;R.setSize(w,h,false);cam.aspect=w/h;cam.updateProjectionMatrix()};
+addEventListener('resize',size);size();
+let mx=0,my=0;addEventListener('pointermove',e=>{mx=e.clientX/innerWidth-.5;my=e.clientY/innerHeight-.5});
+R.setAnimationLoop(t=>{
+  letter.rotation.y=still?-.4:(t%5000)/5000*Math.PI*2;
+  if(!still){letter.position.y=Math.sin(t/900)*.12;rig.rotation.x+=(my*.3-rig.rotation.x)*.05;rig.rotation.z+=(-mx*.18-rig.rotation.z)*.05}
+  R.render(scene,cam);
+});
+})();
+</script>
+</body>
+</html>
